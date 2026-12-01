@@ -1,0 +1,56 @@
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Goran+%F0%9F%91%8B;Staff+%2F+Senior+Backend+Engineer;Real-time+video%2C+WebRTC+%26+telehealth)](https://git.io/typing-svg)
+
+</div>
+
+## About Me
+
+Backend-focused full-stack engineer with 20+ years of shipping production systems. I build real-time video platforms (WebRTC, FFmpeg/GPU encoding pipelines), healthcare integrations (HL7, FHIR, Epic, Cerner) and the cloud infrastructure that runs them.
+
+## 💻 Tech Stack
+
+<div align="center">
+
+[![Languages](https://skillicons.dev/icons?i=php,js,ts,nodejs,go,py,ruby,rails&theme=dark)](https://skillicons.dev)
+<br/>
+[![Frameworks and data](https://skillicons.dev/icons?i=react,angular,mysql,postgres,redis,rabbitmq&theme=dark)](https://skillicons.dev)
+<br/>
+[![Infrastructure](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,linux,nginx,git&theme=dark)](https://skillicons.dev)
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=GoranGolijanin&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GoranGolijanin&theme=tokyonight" alt="GitHub Stats" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GoranGolijanin&theme=tokyonight" alt="Top Languages" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GoranGolijanin/GoranGolijanin/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GoranGolijanin/GoranGolijanin/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GoranGolijanin/GoranGolijanin/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/goran-golijanin/)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/GoranGolijanin)
+
+</div>
