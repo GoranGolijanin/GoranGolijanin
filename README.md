@@ -21,6 +21,13 @@ Full-stack engineer with 20+ years of shipping production systems. I build real-
 - Running open-weight LLMs locally (Ollama, Qwen) for private AI workflows
 - Staff-level system design: distributed systems, event-driven architecture, observability and SLOs
 
+## 🥅 Goals for 2026/2027
+
+- Open source more of my work, starting with tools from my SaaS projects
+- Ship a production service in Go
+- Grow License Verify and SSL Beacon into steady, profitable products
+- Write about real-time video and telehealth engineering
+
 ## 💻 Tech Stack
 
 <div align="center">
