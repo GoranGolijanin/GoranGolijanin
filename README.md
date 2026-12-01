@@ -6,7 +6,7 @@
 
 ## About Me
 
-Full-stack engineer with 20+ years of shipping production systems. I build real-time video platforms (WebRTC, FFmpeg/GPU encoding pipelines), healthcare integrations (HL7, FHIR, Epic, Cerner) and the cloud infrastructure that runs them.
+Full-stack engineer with 21+ years of shipping production systems. I build real-time video platforms (WebRTC, FFmpeg/GPU encoding pipelines), healthcare integrations (HL7, FHIR, Epic, Cerner) and the cloud infrastructure that runs them.
 
 ## 🛠 Currently Working On
 
