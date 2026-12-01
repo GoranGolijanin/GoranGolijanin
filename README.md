@@ -1,12 +1,19 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Goran+%F0%9F%91%8B;Staff+%2F+Senior+Backend+Engineer;Real-time+video%2C+WebRTC+%26+telehealth)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Goran+%F0%9F%91%8B;Staff+%2F+Senior+Full-Stack+Engineer;Real-time+video%2C+WebRTC+%26+telehealth)](https://git.io/typing-svg)
 
 </div>
 
 ## About Me
 
-Backend-focused full-stack engineer with 20+ years of shipping production systems. I build real-time video platforms (WebRTC, FFmpeg/GPU encoding pipelines), healthcare integrations (HL7, FHIR, Epic, Cerner) and the cloud infrastructure that runs them.
+Full-stack engineer with 20+ years of shipping production systems. I build real-time video platforms (WebRTC, FFmpeg/GPU encoding pipelines), healthcare integrations (HL7, FHIR, Epic, Cerner) and the cloud infrastructure that runs them.
+
+## 🛠 Currently Working On
+
+- Platform & integration engineering at eVisit (telehealth): Epic/Cerner integrations, WebRTC video, AWS ECS
+- SaaS side projects: [License Verify](https://licenseverificationapi.com) (license verification and monitoring API) and [SSL Beacon](https://sslbeacon.com) (SSL certificate monitoring and expiry alerts)
+- AI-assisted development workflows with Claude Code (agents, MCP servers, automation)
+- FFmpeg/GPU video encoding pipelines and real-time WebRTC
 
 ## 💻 Tech Stack
 
