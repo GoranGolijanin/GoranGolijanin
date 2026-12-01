@@ -32,11 +32,22 @@ Full-stack engineer with 21+ years of shipping production systems. I build real-
 
 <div align="center">
 
-[![Languages](https://skillicons.dev/icons?i=php,js,ts,nodejs,go,py,ruby,rails&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=php,js,ts,nodejs,go,py,ruby,bash&theme=dark)](https://skillicons.dev)
 <br/>
-[![Frameworks and data](https://skillicons.dev/icons?i=react,angular,mysql,postgres,redis,rabbitmq&theme=dark)](https://skillicons.dev)
+[![Frameworks](https://skillicons.dev/icons?i=react,angular,nextjs,express,rails,laravel,symfony,jquery,bootstrap,wordpress&theme=dark)](https://skillicons.dev)
 <br/>
-[![Infrastructure](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,linux,nginx,git&theme=dark)](https://skillicons.dev)
+[![Data](https://skillicons.dev/icons?i=mysql,postgres,redis,rabbitmq,elasticsearch&theme=dark)](https://skillicons.dev)
+<br/>
+[![Cloud and DevOps](https://skillicons.dev/icons?i=aws,cloudflare,docker,kubernetes,terraform,githubactions,jenkins,gitlab,nginx&theme=dark)](https://skillicons.dev)
+<br/>
+[![Monitoring, OS and tools](https://skillicons.dev/icons?i=prometheus,grafana,linux,ubuntu,debian,git,vscode,phpstorm,postman&theme=dark)](https://skillicons.dev)
+
+![WebRTC](https://img.shields.io/badge/-WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+![Pulumi](https://img.shields.io/badge/-Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
+![Puppet](https://img.shields.io/badge/-Puppet-FFAE1A?style=for-the-badge&logo=puppet&logoColor=black)
+![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Ionic](https://img.shields.io/badge/-Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 
 </div>
 
