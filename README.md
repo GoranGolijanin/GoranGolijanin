@@ -15,6 +15,12 @@ Full-stack engineer with 20+ years of shipping production systems. I build real-
 - AI-assisted development workflows with Claude Code (agents, MCP servers, automation)
 - FFmpeg/GPU video encoding pipelines and real-time WebRTC
 
+## 🌱 Currently Learning
+
+- Refreshing and going deeper on Go: concurrency patterns, generics and the newer tooling
+- Running open-weight LLMs locally (Ollama, Qwen) for private AI workflows
+- Staff-level system design: distributed systems, event-driven architecture, observability and SLOs
+
 ## 💻 Tech Stack
 
 <div align="center">
